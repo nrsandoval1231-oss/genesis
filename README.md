@@ -20,3 +20,9 @@ Genesis is an invention program, **not** another general-purpose agent platform.
 Vision documented. Argus/Polytrope have run an early GENESIS-001 E02 modeling exercise. Nine cases were evaluated; none demonstrated net-positive energy. End-to-end autonomous invention and physical validation are **not yet demonstrated**.
 
 The next milestone is a reproducible baseline and competing-architecture evaluation, not a product launch.
+
+## Builder handoff
+
+[STATE.md](STATE.md) · [MISSION.md](MISSION.md) · [AGENTS.md](AGENTS.md) · [CLAUDE.md](CLAUDE.md) · [MEMORY.md](MEMORY.md)
+
+[VISION.md](docs/VISION.md) · [RESEARCH_CHARTER.md](docs/RESEARCH_CHARTER.md) · [GENESIS-001.md](missions/GENESIS-001.md)
